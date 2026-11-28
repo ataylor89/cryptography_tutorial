@@ -1,0 +1,92 @@
+Example usage
+=============
+
+sha256.py
+------
+
+Example:
+
+    # cd to the part8_sha256 directory
+    % cd ~/Github/cryptography_tutorial/part8_sha256
+
+    # Bring up the help menu
+    % python sha256.py -h
+    usage: sha256.py [-h] [-i INPUTFILE] [-o OUTPUTFILE] [-c] [message]
+
+    SHA256 Hashing Algorithm
+
+    positional arguments:
+      message
+
+    options:
+      -h, --help            show this help message and exit
+      -i, --inputfile INPUTFILE
+      -o, --outputfile OUTPUTFILE
+      -c, --compare
+
+    # Calculate the SHA256 hash of several inputs
+    # Compare the result against Python's built-in hashlib.sha256 function
+
+    # Experiment 1
+    % python sha256.py "rayleigh scattering causes the sky to be blue" -c
+    e6bc72bdee05634cc4299d26ae140a6e635a4760825f8b8d313ad2b7bbe838cc
+    e6bc72bdee05634cc4299d26ae140a6e635a4760825f8b8d313ad2b7bbe838cc (hashlib)
+
+    # Experiment 2
+    % python sha256.py "does axial tilt cause the seasons?" -c
+    fb2455791cc182f530f542750d36939a33b6c35c7e979cd0dc32ff15ed99869e
+    fb2455791cc182f530f542750d36939a33b6c35c7e979cd0dc32ff15ed99869e (hashlib)
+
+    # Experiment 3
+    % python sha256.py "when the weight of water droplets, in clouds, is greater than the air resistance that suspends them, it rains" -c 
+    87c38dc139514e56ab760e014d5ffeb0add82521affaa498a6d774c8b84de656
+    87c38dc139514e56ab760e014d5ffeb0add82521affaa498a6d774c8b84de656 (hashlib)
+
+    # Experiment 4
+    % python sha256.py -i sha256.py -c
+    3e5c353dcc97dfcefac796691f08bbdc6b3a5fe64c4035ebb400a1542f6f1e41
+    3e5c353dcc97dfcefac796691f08bbdc6b3a5fe64c4035ebb400a1542f6f1e41 (hashlib)
+
+    # Experiment 5
+    % python sha256.py -i SHA256.java -c
+    d01a1526151271181c8a096619c41aca2b582e5c1d1a9ede1603cd82f58f19fb
+    d01a1526151271181c8a096619c41aca2b582e5c1d1a9ede1603cd82f58f19fb (hashlib)
+
+SHA256.java
+--------
+
+Example:
+
+    # cd to the part8_sha256 directory
+    % cd ~/Github/cryptography_tutorial/part8_sha256
+
+    # Compile the Java source code into bytecode
+    % javac SHA256.java
+
+    # Calculate the SHA256 hash of several inputs
+    # Compare the result against Python's built-in hashlib.sha256 function
+
+    # Experiment 1
+    % java SHA256 "rayleigh scattering causes the sky to be blue" -c
+    e6bc72bdee05634cc4299d26ae140a6e635a4760825f8b8d313ad2b7bbe838cc
+    e6bc72bdee05634cc4299d26ae140a6e635a4760825f8b8d313ad2b7bbe838cc (hashlib)
+
+    # Experiment 2
+    % java SHA256 "does axial tilt cause the seasons?" -c
+    fb2455791cc182f530f542750d36939a33b6c35c7e979cd0dc32ff15ed99869e
+    fb2455791cc182f530f542750d36939a33b6c35c7e979cd0dc32ff15ed99869e (hashlib)
+
+    # Experiment 3
+    % java SHA256 "when the weight of water droplets, in clouds, is greater than the air resistance that suspends them, it rains" -c 
+    87c38dc139514e56ab760e014d5ffeb0add82521affaa498a6d774c8b84de656
+    87c38dc139514e56ab760e014d5ffeb0add82521affaa498a6d774c8b84de656 (hashlib)
+
+    # Experiment 4
+    % java SHA256 -i sha256.py -c
+    3e5c353dcc97dfcefac796691f08bbdc6b3a5fe64c4035ebb400a1542f6f1e41
+    3e5c353dcc97dfcefac796691f08bbdc6b3a5fe64c4035ebb400a1542f6f1e41 (hashlib)
+
+    # Experiment 5
+    % java SHA256 -i SHA256.java -c
+    d01a1526151271181c8a096619c41aca2b582e5c1d1a9ede1603cd82f58f19fb
+    d01a1526151271181c8a096619c41aca2b582e5c1d1a9ede1603cd82f58f19fb (hashlib)
