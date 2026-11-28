@@ -123,7 +123,7 @@ Notes
 *       - You can use MD5 as the hash function, but there might be other algorithms that are more secure
 *       - You can use SHA-256 as the hash function, and it might be more secure than MD5
 *       - The server compares the password hash of the submitted password with the password hash stored in the database
-*       - If the two password hashes are the same, then it might be a valid login
+*       - If the two password hashes are the same, then it might be a valid login attempt
 *       - If the two password hashes are different, then the login attempt fails
 * MD5 and SHA-256 are two of the most popular hash functions
 * A hash function is an algorithm that converts input of any size into a fixed-size output
