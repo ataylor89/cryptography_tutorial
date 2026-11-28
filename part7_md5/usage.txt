@@ -127,6 +127,6 @@ Notes
 *       - If the two password hashes are different, then the login attempt fails
 * MD5 and SHA-256 are two of the most popular hash functions
 * A hash function is an algorithm that converts input of any size into a fixed-size output
-* A hash function is an algorithm that converts variable-size input into a fixed-size output
+* A hash function is an algorithm that converts a variable-size input into a fixed-size output
 * Ideally, it should be computationally infeasible to get the input if you know the output
 * The more secure the hash function, the harder it is to get the input if you know the output
