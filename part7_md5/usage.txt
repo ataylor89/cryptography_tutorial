@@ -91,3 +91,42 @@ Example:
     % java MD5 -i MD5.java -c
     51c0274276e16c96eab7d322f29cbd62
     51c0274276e16c96eab7d322f29cbd62 (hashlib)
+
+Notes
+-----
+* The MD5 message digest algorithm was designed by Ronald Rivest
+* Ronald Rivest published a paper entitled "The MD5 Message-Digest Algorithm" in 1992
+* Ronald Rivest also designed the RSA cryptography algorithm
+* See "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems" (1978)
+* MD5 accepts an input of any size and produces a fixed-length 128-bit output
+* The same input always produces the same output
+* It's possible for two inputs to produce the same output, but it's also very rare
+* When two inputs produce the same output, we call this a hash collision
+* MD5 has many applications, including:
+*   1. File security
+*       - The author of a file can calculate the MD5 checksum of their file
+*       - They can share the MD5 checksum with their users
+*       - When a user downloads the file, they can calculate the MD5 checksum themselves
+*       - They can compare their checksum against the checksum of the file's author
+*       - If the two checksums are the same, then the file is the same as the intended file
+*       - If the two checksums are different, then the file is different from the intended file
+*   2. Password security
+*       - One strategy for authenticating users is to store a password hash for each user
+*       - The password hash can be stored in a database (e.g. a SQL database or a NoSQL database)
+*       - When the user registers, they send their password over an encrypted connection
+*       - At the last step of processing, the password gets decrypted by the server
+*       - The server does not want to store a plaintext password in its database
+*       - Instead, it stores a password hash, which is very difficult to reverse
+*       - When the user logs in, they send their password over an encrypted connection
+*       - At the last step of processing, the password gets decrypted by the server
+*       - The server calculates a password hash using a secure hash function
+*       - You can use MD5 as the hash function, but there might be other algorithms that are more secure
+*       - You can use SHA-256 as the hash function, and it might be more secure than MD5
+*       - The server compares the password hash of the submitted password with the password hash stored in the database
+*       - If the two password hashes are the same, then it might be a valid login
+*       - If the two password hashes are different, then the login attempt fails
+* MD5 and SHA-256 are two of the most popular hash functions
+* A hash function is an algorithm that converts input of any size into a fixed-size output
+* A hash function is an algorithm that converts variable-size input into fixed-size output
+* Ideally, it should be computationally infeasible to get the input if you know the output
+* The more secure the hash function, the harder it is to get the input if you know the output
