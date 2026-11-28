@@ -1,0 +1,52 @@
+Example usage
+=============
+
+md5.py
+------
+
+    # cd to the part7_md5 directory
+    % cd ~/Github/cryptography_tutorial/part7_md5
+
+    # Bring up the help menu
+    % python md5.py -h
+    usage: md5.py [-h] [-i INPUTFILE] [-o OUTPUTFILE] [-c] [message]
+
+    MD5 Hashing Algorithm
+
+    positional arguments:
+      message
+
+    options:
+      -h, --help            show this help message and exit
+      -i, --inputfile INPUTFILE
+      -o, --outputfile OUTPUTFILE
+      -c, --compare
+
+    # Calculate the MD5 hash of several inputs
+    # Make sure that md5.md5 produces the same result as hashlib.md5
+    # hashlib.md5 is the built-in md5 function included in the Python standard library
+
+    # Experiment 1
+    % python md5.py "rayleigh scattering causes the sky to be blue" -c
+    e4f0f9a566a2c995f83e5b42e2f6e6f0
+    e4f0f9a566a2c995f83e5b42e2f6e6f0 (hashlib)
+
+    # Experiment 2
+    % python md5.py "does axial tilt cause the seasons?" -c
+    5a161cadc28451e3a9e149af6f50c8aa
+    5a161cadc28451e3a9e149af6f50c8aa (hashlib)
+
+    # Experiment 3
+    % python md5.py "when the weight of water droplets, in clouds, is greater than the air resistance that suspends them, it rains" -c
+    a6111e7fcc92b3d64b7bc3f09f0160f0
+    a6111e7fcc92b3d64b7bc3f09f0160f0 (hashlib)
+
+    # Experiment 4
+    % python md5.py -i md5.py -c
+    0c162d24272aeeafe54c139cf4e032ef
+    0c162d24272aeeafe54c139cf4e032ef (hashlib)
+
+    # Experiment 5
+    % python md5.py -i MD5.java -c
+    51c0274276e16c96eab7d322f29cbd62
+    51c0274276e16c96eab7d322f29cbd62 (hashlib)
