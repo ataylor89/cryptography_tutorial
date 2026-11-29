@@ -24,6 +24,7 @@ I thought it would help to compile a glossary of terms that are used in the tuto
 | Packet | A packet is a data structure that has a head and a body (also called a header and a payload) and is used in network programming. The header often contains a field that gives the packet size, or the offset of the message in an enclosing packet, which facilitates reading the packet or the message. | IP packet, UDP datagram, TCP segment, HTTP message, DNS packet, ICMP packet |
 | Parser | A parser is a tool that processes an input and produces a parse tree or a parse result, which makes the input easier to work with and understand. (Etymology: from the Latin word "pars, partis" which means "part" or "parts") | Command-line argument parser, HTTP parser, HTML parser, XML parser, JSON parser, YAML parser, CSV parser, SQL parser, compilers and interpeters, lexical parser, syntax parser, natural language parser |
 | Plaintext | An unencrypted message; unencrypted information ||
+| Pointer | A pointer is a variable that holds a memory address | C pointers, C++ pointers |
 | Protocol | A protocol is a set of rules that allow a client and a server to communicate | IP, TCP, UDP, HTTP, HTTPS, FTP, SFTP, SOAP, SMTP, IMAP |
 | Rule | A rule is an if statement | `if is_leap_year: print('There are 366 days in the year')` |
 | Rule (absolute) | An absolute rule is a rule that has no exceptions | `if True: print('hello world')` |
