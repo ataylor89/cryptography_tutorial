@@ -1,0 +1,41 @@
+Road map
+========
+
+Introduction
+------------
+
+Literally speaking, a road map helps us reach a destination.
+
+A road map is a map of the roads and transportation routes in a geographic area.
+
+Figuratively speaking, a road map helps us achieve a goal.
+
+A road map is a strategy for achieving a goal.
+
+I would like to present a road map for this repository, below.
+
+The road map is a list of goals, milestones, etc.
+
+Goals, milestones, etc
+----------------------
+
+1. Create the starter tutorial, addsubtract.py ✓
+2. Expand the tutorial, and organize the tutorial into eight different topics ✓
+    - Create folders for AddSubtract, ROT13, ROT88, AddSubtract2, XOR, RSA, MD5, SHA-256 ✓
+    - Implement these cryptography algorithms in multiple programming languages ✓
+    - Create an argparse library, for Java, to simplify command-line argument parsing ✓
+3. Add documentation ✓
+    - Create a usage.txt file for each cryptography algorithm ✓
+    - Create a glossary in the top-level (root) directory ✓
+    - Create a references.txt file with references to important papers ✓
+    - Create a changelog (changes.txt) with updates on important changes ✓
+    - Create a version.txt file that gives the current version number ✓
+4. Add two more topics - part nine and part ten
+    - I think that part nine will be a web interface
+    - The web interace will allow the user to encrypt or decrypt a message in a website
+    - I might use Python's built-in http.server module to build a web application
+    - I think that part ten will be a graphical user interface (GUI)
+    - The GUI will allow the user to encrypt or decrypt a message in a graphical application
+    - I might use Python's built-in tkinter module to build a GUI
+    - Status: In progress
+5. Celebrate :)
