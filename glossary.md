@@ -26,4 +26,5 @@ I thought it would help to compile a glossary of terms that are used in the tuto
 | Protocol | A protocol is a set of rules that allow a client and a server to communicate | IP, TCP, UDP, HTTP, HTTPS, FTP, SFTP, SOAP, SMTP, IMAP |
 | Rule | A rule is an if statement | `if is_leap_year: print('There are 366 days in the year')` |
 | Rule (absolute) | An absolute rule is a rule that has no exceptions | `if True: print('hello world')` |
+| Syntax | (1) Syntax is the rules for arranging symbols in a computer program (2) Syntax is the rules or grammar of a programming language | [Python syntax](https://docs.python.org/3/reference/index.html), [Perl syntax](https://perldoc.perl.org/perlsyn), [Ruby syntax](https://docs.ruby-lang.org/en/master/syntax_rdoc.html) |
 | System | (1) An algorithm, a procedure, a list of instructions (2) A set of parts that work together and form a whole | Operating system, computer system, system of linear equations, digestive system, respiratory system, systematic thinking |
