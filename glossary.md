@@ -12,6 +12,7 @@ I thought it would help to compile a glossary of terms that are used in the tuto
 | Binding | A program that interfaces with a program written in another language | Encrypt.java is a Java binding for rsa/encrypt.py |
 | Cipher | A cipher is a cryptography algorithm. A cipher is an algorithm for encrypting or decrypting a message. | AddSubtract, ROT13, ROT88, XOR, RSA |
 | Ciphertext | An encrypted message; encrypted information ||
+| Cryptography | Cryptography is the study of encryption and decryption. (Etymology: from the Ancient Greek words kruptos, which means "hidden" or "secret", and graphe, which means "writing".)| AddSubtract, ROT13, ROT88, XOR, RSA |
 | Data structure | A data structure is a strategy for storing data | Arrays, lists (e.g. Python's built-in list type), linked lists, stacks, queues, maps, hash maps (e.g. java.util.HashMap), tree maps (e.g. java.util.TreeMap, which is based on a red-black tree), dictionaries (e.g. Python's built-in dict type), binary search trees, red-black trees, priority queues, graphs |
 | Decode | To convert code into human-readable data | ASCII, Unicode |
 | Encode | To convert human-readable data into code | ASCII, Unicode |
