@@ -9,7 +9,7 @@ I thought it would help to compile a glossary of terms that are used in the tuto
 | Term | Definition | Examples |
 | ---- | ---------- | -------- |
 | Algorithm | An algorithm is a list of instructions | List algorithms (Quicksort, Quickselect, Binary Search), Tree algorithms (Binary search tree, Red-black tree), Graph algorithms (Snakes and ladders), Stack algorithms (mathematical expression parsing and evaluation), Queue algorithms (Priority queue), Cryptography algorithms (AddSubtract, ROT13, ROT88, XOR, RSA), Hash algorithms (MD5, SHA-256) |
-| Binding | A program that interfaces with a program written in another language | Encrypt.java is a Java binding for rsa/encrypt.py |
+| Binding | A program that interfaces with a program written in another language | Encrypt.java is a Java binding for encrypt.py |
 | Cipher | A cipher is a cryptography algorithm. A cipher is an algorithm for encrypting or decrypting a message. | AddSubtract, ROT13, ROT88, XOR, RSA |
 | Ciphertext | An encrypted message; encrypted information ||
 | Cryptography | Cryptography is the study of encryption and decryption. (Etymology: from the Ancient Greek words kruptos, which means "hidden" or "secret", and graphe, which means "writing".)| AddSubtract, ROT13, ROT88, XOR, RSA |
