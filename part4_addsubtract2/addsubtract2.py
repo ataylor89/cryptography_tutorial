@@ -13,16 +13,13 @@ def encrypt(plaintext, key):
             raise ValueError('codepoint + key > sys.maxunicode')
         target = codepoint + key_part
         ciphertext += chr(target)
-    bytearr = ciphertext.encode('utf-8')
-    encoded_ciphertext = base64.b64encode(bytearr).decode('utf-8')
-    return encoded_ciphertext
+    return ciphertext
 
 def decrypt(ciphertext, key):
     plaintext = ''
-    decoded_ciphertext = base64.b64decode(ciphertext).decode('utf-8')
     keylen = len(key)
-    for i in range(len(decoded_ciphertext)):
-        character = decoded_ciphertext[i]
+    for i in range(len(ciphertext)):
+        character = ciphertext[i]
         codepoint = ord(character)
         key_part = key[i % keylen]
         if codepoint - key_part < 0:
@@ -39,6 +36,7 @@ if __name__ == '__main__':
     mode_group = argparser.add_mutually_exclusive_group(required=True)
     mode_group.add_argument('-e', '--encrypt', action='store_true')
     mode_group.add_argument('-d', '--decrypt', action='store_true')
+    argparser.add_argument('-b64', '--base64', action='store_true')
     argparser.add_argument('-k', '--key', type=float, nargs='+', default=[10e5])
     argparser.add_argument('-o', '--outputfile', type=str)
     args = argparser.parse_args()
@@ -53,9 +51,18 @@ if __name__ == '__main__':
         print('Unable to parse key as a list of integers')
         sys.exit(1)
     if args.encrypt:
-        output = encrypt(message, key)
+        if args.base64:
+            encrypted_message = encrypt(message, key)
+            bytearr = encrypted_message.encode('utf-8')
+            output = base64.b64encode(bytearr).decode('utf-8')
+        else:
+            output = encrypt(message, key)
     else:
-        output = decrypt(message, key)
+        if args.base64:
+            decoded_message = base64.b64decode(message).decode('utf-8')
+            output = decrypt(decoded_message, key)
+        else:
+            output = decrypt(message, key)
     if args.outputfile:
         with open(args.outputfile, 'w') as file:
             file.write(output)
