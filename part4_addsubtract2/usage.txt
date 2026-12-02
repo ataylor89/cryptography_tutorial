@@ -63,18 +63,18 @@ Example:
     % cd ~/Github/cryptography_tutorial/part4_addsubtract2
 
     # Encrypt a message with a key of "100 101 102"
-    % python addsubtract2.py "hello world today is thursday" -e -k 100 101 102 
+    % python addsubtract2.py "hello world today is thursday" -e -b64 -k 100 101 102
     w4zDisOSw5DDlMKGw5vDlMOYw5DDicKGw5jDlMOKw4XDnsKGw43DmMKGw5jDjcObw5bDmMOKw4XDng==
 
     # Encrypt a message with a key of "100 101 102" and write to cipher.txt
-    % python addsubtract2.py "hello world today is thursday" -e -k 100 101 102 -o cipher.txt
+    % python addsubtract2.py "hello world today is thursday" -e -b64 -k 100 101 102 -o cipher.txt
 
     # Inspect cipher.txt
     % cat cipher.txt
     w4zDisOSw5DDlMKGw5vDlMOYw5DDicKGw5jDlMOKw4XDnsKGw43DmMKGw5jDjcObw5bDmMOKw4XDng==
 
     # Decrypt cipher.txt
-    % python addsubtract2.py -i cipher.txt -k 100 101 102
+    % python addsubtract2.py -i cipher.txt -d -b64 -k 100 101 102
     hello world today is thursday
 
 Notes:
