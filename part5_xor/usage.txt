@@ -61,5 +61,3 @@ Notes
 * Xor has the associative property, so (a^b)^b = a^(b^b) = a^0 = a
 * Xor cryptography is based on the fact that (m^k)^k = m
 *   where m is a character in our message and k is a character in our key
-* In Xor.java, base64 encoding is an option controlled by the -b64 flag
-* In xor.py, base64 encoding is always on
