@@ -20,8 +20,8 @@ Software Development Environment
 8. I have Python, Java, Perl, Ruby, C and C++ installed on my system
     * Either they came pre-installed with macOS, or I installed them on my own
 9. I make ample use of my Dock
-    * To make your Dock visible, move your mouse pointer to the bottom of the screen
-    * Finder is the leftmost icon in the Dock, by default
+    * If it's not visible, you can move your pointer to the bottom of the screen to make it appear
+    * I have Finder, Terminal, and a web browser saved to my Dock as shortcuts
 10. I make ample use of the menu bar
-    * The menu bar is at the top of the screen
     * If it's not visible, you can move your pointer to the top of the screen to make it appear
+    * I use the Apple menu, the app menus, the status menus, Spotlight, Control Center, etc
