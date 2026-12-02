@@ -56,9 +56,9 @@ In graph theory, a hub-and-spoke graph is defined in this way:
 2. The hub is connected to every spoke
 3. To get from one spoke to another, you have to go through the hub
 
-By analogy, normal mode is the hub, and the other six basic modes are the spokes.
+By analogy, normal mode is the hub, and the other modes are the spokes.
 
-We typically have to go through normal mode, to get to the other six basic modes.
+We typically have to go through normal mode, to get to the other modes.
 
 I'll detail the instructions for doing so, below:
 
