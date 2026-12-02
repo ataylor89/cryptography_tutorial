@@ -18,7 +18,7 @@ The most common way to open vim is on the command-line.
 If you're using macOS, you can follow these steps:
 
 1. Launch Terminal (Finder->Application->Utilities->Terminal)
-2. Type the command "vim" in Terminal, and press the enter/return key
+2. Type the command "vim" in Terminal, and press the return key
 3. You should see the message "VIM - Vi IMproved by Bram Moolenaar et al" appear on the screen
 
 If you want to open a specific file in vim, then you can follow these steps.
