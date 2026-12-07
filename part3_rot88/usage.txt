@@ -16,16 +16,16 @@ Example 1:
     % export CLASSPATH=.:../lib
 
     # Encrypt a message using the rot88 algorithm
-    % java Rot88 "hello world today is thursday" -e
+    % java Rot88 "hello world today is thursday"
 
     # Encrypt a message using the rot88 algorithm, and write to cipher.txt
-    % java Rot88 "hello world today is thursday" -e -o cipher.txt
+    % java Rot88 "hello world today is thursday" -o cipher.txt
 
     # Inspect cipher.txt
     % cat cipher.txt
 
     # Decrypt cipher.txt
-    % java Rot88 -i cipher.txt -d
+    % java Rot88 -i cipher.txt
     hello world today is thursday
 
 Example 2:
