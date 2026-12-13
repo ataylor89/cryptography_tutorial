@@ -32,7 +32,8 @@ public class Rot88 {
         for (char input : message.toCharArray()) {
             int source = (int) input;
             int target = (source + 0x88000) % 0x110000;
-            builder.append((char) target);
+            char output = (char) target;
+            builder.append(output);
         }
         return builder.toString();
     }
