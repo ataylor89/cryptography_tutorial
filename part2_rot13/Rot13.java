@@ -49,8 +49,8 @@ public class Rot13 {
         try {
             ArgumentParser parser = new ArgumentParser();
             Options options = new Options();
-            options.addOption("i", "inputfile", true, "Path to input file");
-            options.addOption("o", "outputfile", true, "Path to output file");
+            options.add("i", "inputfile", true, "Path to input file");
+            options.add("o", "outputfile", true, "Path to output file");
             ParseResult result = parser.parse(options, args);
             message = result.getPositionalArg(0);
             inputfile = result.getParsedOptionValue("inputfile");
